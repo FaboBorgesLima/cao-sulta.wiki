@@ -9,18 +9,18 @@ A cada ano que se passa os pets fazem tem mais impacto na vida do brasileiro, e 
 # Descrição do Sistema
 
 * Veterinário:
- * Vai se cadastrar usando o CRMV e email.
- * Convidar tutores via Email.
- * Com a permissão do tutor:
-  * Adicionar animais.
-  * Agendar e registrar consultas com imagem e texto.
-  * Agendar medicamentos.
-  * Ver o histórico do animal.
+  * Vai se cadastrar usando o CRMV e email.
+  * Convidar tutores via Email.
+  * Com a permissão do tutor:
+    * Adicionar animais.
+    * Agendar e registrar consultas com imagem e texto.
+    * Agendar medicamentos.
+    * Ver o histórico do animal.
 
 * Tutor:
- * Se registrar com CPF e email.
- * Aceitar atendimentos com veterinários.
- * Ver medicamentos, reconsultas e histórico.
+   * Se registrar com CPF e email.
+   * Aceitar atendimentos com veterinários.
+   * Ver medicamentos, reconsultas e histórico.
 
 # Impacto Esperado
 
