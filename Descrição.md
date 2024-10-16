@@ -8,8 +8,19 @@ A cada ano que se passa os pets fazem tem mais impacto na vida do brasileiro, e 
 
 # Descrição do Sistema
 
-* Tutor: O tutor vai ser registrado pelo veterinário ou por si usando um email. Aonde ele vai ter acesso ao histórico, medicamentos, consultas  e operações de seus pets.
-* Veterinário: Vai se cadastrar usando um CRMV, poder adicionar paciêntes, medicamentos, consultas e operações. Além de conseguir visualizar o histórico do animal.
+* Veterinário:
+ * Vai se cadastrar usando o CRMV e email.
+ * Convidar tutores via Email.
+ * Com a permissão do tutor:
+  * Adicionar animais.
+  * Agendar e registrar consultas com imagem e texto.
+  * Agendar medicamentos.
+  * Ver o histórico do animal.
+
+* Tutor:
+ * Se registrar com CPF e email.
+ * Aceitar atendimentos com veterinários.
+ * Ver medicamentos, reconsultas e histórico.
 
 # Impacto Esperado
 
