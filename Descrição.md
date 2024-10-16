@@ -17,6 +17,8 @@ A cada ano que se passa os pets fazem tem mais impacto na vida do brasileiro, e 
 
 # Requisitos Técnicos
 
+Serão utilizados:
+
 * docker.
 * PHP.
 * MySQL.
