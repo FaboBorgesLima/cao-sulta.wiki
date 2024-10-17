@@ -11,6 +11,8 @@ A cada ano que se passa os pets fazem tem mais impacto na vida do brasileiro, e 
 * Veterinário:
   * Vai se cadastrar usando o CRMV e email.
   * Convidar tutores via Email.
+  * Alterar consultas escritas postadas recentemente por ele.
+  * Alterar medicamentos que ainda estão sendo tomados.
   * Com a permissão do tutor:
     * Adicionar animais.
     * Agendar e registrar consultas com imagem e texto.
