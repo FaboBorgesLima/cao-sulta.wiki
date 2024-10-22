@@ -2,6 +2,8 @@
 
 O CãoSulta é um sistema simples de gerenciamento de consultas de pets, seus históricos médicos e medicamentos. Focando em melhorar o atendimento.
 
+[video de apresentação](https://youtu.be/znEjEppiDlE)
+
 # Tema
 
 A cada ano que se passa os pets fazem tem mais impacto na vida do brasileiro, e com isso a necessidade de um sistema de gerenciamento que consiga fornecer dados confiáveis de histórico de pets.
@@ -11,12 +13,10 @@ A cada ano que se passa os pets fazem tem mais impacto na vida do brasileiro, e 
 * Veterinário:
   * Vai se cadastrar usando o CRMV e email.
   * Convidar tutores via Email.
-  * Alterar consultas escritas postadas recentemente por ele.
-  * Alterar medicamentos que ainda estão sendo tomados.
   * Com a permissão do tutor:
     * Adicionar animais.
-    * Agendar e registrar consultas com imagem e texto.
-    * Agendar medicamentos.
+    * Agendar e adicionar consultas com imagem e texto e alterar se adicionadas recentemente.
+    * Receitar medicamentos e alterar receitas de medicamentos que ainda estão sendo tomados.
     * Ver o histórico do animal.
 
 * Tutor:
@@ -37,3 +37,4 @@ Serão utilizados:
 * MySQL.
 * TailwindCSS.
 * TypeScript.
+* PHPUnit.
