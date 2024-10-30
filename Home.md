@@ -1,2 +1,6 @@
-# [Descrição](https://github.com/FaboBorgesLima/cao-sulta/wiki/Descri%C3%A7%C3%A3o)
-# [Mantanedores](https://github.com/FaboBorgesLima/cao-sulta/wiki/Mantenedores)
+# CãoSulta
+
+O CãoSulta é um sistema simples de gerenciamento de consultas de pets, seus históricos médicos e medicamentos. Focando em melhorar o atendimento.
+
+1. [Descrição](https://github.com/FaboBorgesLima/cao-sulta/wiki/Descri%C3%A7%C3%A3o)
+1. [Mantanedores](https://github.com/FaboBorgesLima/cao-sulta/wiki/Mantenedores)
