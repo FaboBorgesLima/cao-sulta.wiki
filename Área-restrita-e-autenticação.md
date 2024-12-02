@@ -1,0 +1,1 @@
+Área restrita e autenticação
