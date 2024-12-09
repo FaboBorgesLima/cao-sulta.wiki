@@ -4,6 +4,6 @@ Nesta entrega foi criado um CRUD do sistema abrangendo o requisito de adição d
 - Atualizar os pets.
 - Deletar os pets.
 
-[Última Pull request do CRUD](https://github.com/FaboBorgesLima/cao-sulta/pull/12)
+[Último Pull request do CRUD](https://github.com/FaboBorgesLima/cao-sulta/pull/12)
 
 [Video explicativo](https://youtu.be/kehwx2lkWME)
