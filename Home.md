@@ -5,4 +5,5 @@ O CãoSulta é um sistema simples de gerenciamento de consultas de pets, seus hi
 1. [Descrição](https://github.com/FaboBorgesLima/cao-sulta/wiki/Descri%C3%A7%C3%A3o)
 1. [Mantanedores](https://github.com/FaboBorgesLima/cao-sulta/wiki/Mantenedores)
 1. [Diagrama de atividades](https://github.com/FaboBorgesLima/cao-sulta/wiki/Diagrama-de-atividades)
-2. [Modelagem de dados](https://github.com/FaboBorgesLima/cao-sulta/wiki/Modelagem-de-dados)
+1. [Modelagem de dados](https://github.com/FaboBorgesLima/cao-sulta/wiki/Modelagem-de-dados)
+1. [CRUD pets](https://github.com/FaboBorgesLima/cao-sulta/wiki/CRUD-pets)
